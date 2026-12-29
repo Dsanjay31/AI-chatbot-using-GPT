@@ -1,0 +1,74 @@
+[
+  {
+    "topic": "Artificial Intelligence",
+    "keywords": [
+      "ai",
+      "artificial intelligence",
+      "machine learning",
+      "deep learning",
+      "ml"
+    ],
+    "answer": "Artificial Intelligence (AI) is the simulation of human intelligence by machines. Machine Learning (ML) is a subset of AI where models learn patterns from data, and Deep Learning uses multi-layered neural networks for complex tasks like vision and language."
+  },
+  {
+    "topic": "Transformers & GPT",
+    "keywords": [
+      "gpt",
+      "transformer",
+      "attention",
+      "llm",
+      "large language model",
+      "openai"
+    ],
+    "answer": "GPT (Generative Pre-trained Transformer) is a decoder-only Transformer architecture that uses self-attention to predict the next token in a sequence. It powers conversational AI by learning rich contextual representations from large text corpora."
+  },
+  {
+    "topic": "Python Programming",
+    "keywords": [
+      "python",
+      "pandas",
+      "numpy",
+      "streamlit",
+      "code",
+      "programming"
+    ],
+    "answer": "Python is the leading language for AI and Data Science thanks to its readability and ecosystem\u2014including pandas for data analysis, scikit-learn for classical ML, PyTorch for deep learning, and Streamlit for building interactive web apps quickly."
+  },
+  {
+    "topic": "Data Science Workflow",
+    "keywords": [
+      "data science",
+      "workflow",
+      "eda",
+      "pipeline",
+      "feature engineering",
+      "dataset"
+    ],
+    "answer": "A typical Data Science workflow follows: (1) Problem definition, (2) Data collection & cleaning, (3) Exploratory Data Analysis (EDA), (4) Feature engineering, (5) Model training & evaluation, and (6) Deployment & monitoring."
+  },
+  {
+    "topic": "RAG (Retrieval-Augmented Generation)",
+    "keywords": [
+      "rag",
+      "retrieval",
+      "augmented",
+      "hallucination",
+      "context",
+      "knowledge base"
+    ],
+    "answer": "Retrieval-Augmented Generation (RAG) grounds a language model by retrieving relevant snippets from a local knowledge base or document store before generating a reply. This improves factual accuracy and lets the chatbot answer domain-specific questions."
+  },
+  {
+    "topic": "Evaluation Metrics",
+    "keywords": [
+      "accuracy",
+      "f1",
+      "precision",
+      "recall",
+      "rmse",
+      "metric",
+      "evaluate"
+    ],
+    "answer": "Common ML metrics include Accuracy, Precision, Recall, and F1-score for classification, and RMSE, MAE, and R\u00b2 for regression. Choosing the right metric depends on class balance and the business cost of false positives vs. false negatives."
+  }
+]
